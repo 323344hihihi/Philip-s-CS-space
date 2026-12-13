@@ -1,0 +1,10 @@
+baseURL = 'https://323344hihihi.github.io/'
+locale = 'zh-cn'  # 替换了原来的 languageCode
+title = "Philip's CS space"
+theme = 'ananke'
+
+hasCJKLanguage = true
+enableGitInfo = true
+[params]
+  author = "Philip"                  # 你的名字
+  description = "底层原理、算法、大模型...这里什么都会涉及" # 

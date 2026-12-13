@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Posts on Philip&#39;s CS space</title>
+		<link>http://localhost:1313/posts/</link>
+		<description>Recent content in Posts on Philip&#39;s CS space</description>
+		<generator>Hugo</generator>
+		<language>zh-cn</language>
+		
+		
+		
+		
+			<lastBuildDate>Sun, 13 Dec 2026 15:30:00 +0800</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>My First Post</title>
+				<link>http://localhost:1313/posts/my-first-post/</link>
+				<pubDate>Sun, 13 Dec 2026 15:30:00 +0800</pubDate>
+				<guid>http://localhost:1313/posts/my-first-post/</guid>
+				<description>&lt;p&gt;计算机术语&lt;/p&gt;&#xA;&lt;p&gt;RAG 内网穿透 SQL注入&lt;/p&gt;&#xA;&lt;p&gt;兴趣：网站攻击&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
