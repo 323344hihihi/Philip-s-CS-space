@@ -2,7 +2,7 @@
 date = '2026-12-13T23:18:59+08:00'
 title = 'How I build this website'
 categories = ['essays']
-tags = ['Hugo']
+tags = ['Hugo','English']
 +++
 Background:
     Today I plan to build my blog website. It benefits me a lot because it not only encourage me to study more and think deeper, but also serve like a notepad keeping my notes. I started, soon faced problems.
