@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Hugo on Philip&#39;s CS space</title>
+        <link>http://localhost:1313/tags/hugo/</link>
+        <description>Recent content in Hugo on Philip&#39;s CS space</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Sun, 13 Dec 2026 23:18:59 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/hugo/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>How I build this website</title>
+            <link>http://localhost:1313/p/how-i-build-this-website/</link>
+            <pubDate>Sun, 13 Dec 2026 23:18:59 +0800</pubDate>
+            <guid>http://localhost:1313/p/how-i-build-this-website/</guid>
+            <description>&lt;p&gt;Background:&#xA;Today I plan to build my blog website. It benefits me a lot because it not only encourage me to study more and think deeper, but also serve like a notepad keeping my notes. I started, soon faced problems.&lt;/p&gt;&#xA;&lt;p&gt;Problem:&#xA;Why I download a &amp;rsquo;extended&amp;rsquo; version but the version information told me it not?&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>

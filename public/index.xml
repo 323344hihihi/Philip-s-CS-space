@@ -1,24 +1,21 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
-	<channel>
-		<title>Philip&#39;s CS space</title>
-		<link>http://localhost:1313/</link>
-		<description>Recent content on Philip&#39;s CS space</description>
-		<generator>Hugo</generator>
-		<language>zh-cn</language>
-		
-		
-		
-		
-			<lastBuildDate>Sun, 13 Dec 2026 15:30:00 +0800</lastBuildDate>
-		
-			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
-			<item>
-				<title>My First Post</title>
-				<link>http://localhost:1313/posts/my-first-post/</link>
-				<pubDate>Sun, 13 Dec 2026 15:30:00 +0800</pubDate>
-				<guid>http://localhost:1313/posts/my-first-post/</guid>
-				<description>&lt;p&gt;计算机术语&lt;/p&gt;&#xA;&lt;p&gt;RAG 内网穿透 SQL注入&lt;/p&gt;&#xA;&lt;p&gt;兴趣：网站攻击&lt;/p&gt;</description>
-			</item>
-	</channel>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Philip&#39;s CS space</title>
+        <link>http://localhost:1313/</link>
+        <description>Recent content on Philip&#39;s CS space</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Sun, 13 Dec 2026 23:18:59 +0800</lastBuildDate><atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>Kali Linux</title>
+            <link>http://localhost:1313/p/kali-linux/</link>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/p/kali-linux/</guid>
+            <description>&lt;p&gt;I downloaded Kali Linux image from &lt;a class=&#34;link&#34; href=&#34;https://www.kali.org/docs/introduction/download-official-kali-linux-images/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xD;&#xA;    &gt;https://www.kali.org/docs/introduction/download-official-kali-linux-images/&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;See what&amp;rsquo;s special on it.&lt;/p&gt;&#xA;</description>
+        </item><item>
+            <title>How I build this website</title>
+            <link>http://localhost:1313/p/how-i-build-this-website/</link>
+            <pubDate>Sun, 13 Dec 2026 23:18:59 +0800</pubDate>
+            <guid>http://localhost:1313/p/how-i-build-this-website/</guid>
+            <description>&lt;p&gt;Background:&#xA;Today I plan to build my blog website. It benefits me a lot because it not only encourage me to study more and think deeper, but also serve like a notepad keeping my notes. I started, soon faced problems.&lt;/p&gt;&#xA;&lt;p&gt;Problem:&#xA;Why I download a &amp;rsquo;extended&amp;rsquo; version but the version information told me it not?&lt;/p&gt;&#xA;&lt;p&gt;The formate of date: date = &amp;lsquo;2026-12-13T23:18:59+08:00&amp;rsquo;. It&amp;rsquo;s obvious that every piece represents. What deverse noticing is that Hugo defaults to not post the article whose date is in future. For example, it is 2026/12/14, I create a markdown file and the date inside is 2026/12/15. When Hugo succeeds to build, users can&amp;rsquo;s see the article. It seems a bug for new users, but just a feature.&lt;/p&gt;&#xA;</description>
+        </item></channel>
 </rss>

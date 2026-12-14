@@ -1,10 +1,125 @@
 baseURL = 'https://323344hihihi.github.io/'
-locale = 'zh-cn'  # 替换了原来的 languageCode
+locale = 'zh-cn'
 title = "Philip's CS space"
-theme = 'ananke'
+theme = 'Stack'
 
 hasCJKLanguage = true
 enableGitInfo = true
+defaultContentLanguage = 'zh-cn'
+
+# 首页每页文章数（Stack demo 用的是 3）
+[pagination]
+  pagerSize = 3
+
+# 文章地址形态：/p/xxx/，独立页面（归档、搜索等）走 /xxx/
+[permalinks]
+  posts = "/p/:slug/"
+  page = "/:slug/"
+
 [params]
-  author = "Philip"                  # 你的名字
-  description = "底层原理、算法、大模型...这里什么都会涉及" # 
+  author = "Philip"
+  description = "底层原理、算法、大模型...这里什么都会涉及"
+  # 首页列表只取这个 section 下的文章；你的文章在 content/posts，主题默认 "post"，不改会导致首页空白
+  mainSections = ["posts"]
+  rssFullContent = true
+  favicon = "img/avatar.png"
+
+  [params.footer]
+    since = 2026
+    customText = ""
+
+  [params.sidebar]
+    emoji = "✏️"
+    subtitle = "底层原理、算法、大模型，这里什么都会涉及"
+    avatar = "img/avatar.png"
+
+  # 右侧边栏组件：homepage 用于首页，page 用于文章页
+  [params.widgets]
+    homepage = [
+      { type = "search" },
+      { type = "archives", params = { limit = 5 } },
+      { type = "categories", params = { limit = 10 } },
+      { type = "tag-cloud", params = { limit = 10 } },
+    ]
+    page = [{ type = "toc" }]
+
+  [params.article]
+    toc = true
+    readingTime = true
+
+    [params.article.license]
+      enabled = false
+
+  [params.comments]
+    # 需要评论时改 true，并配置 [services.disqus] 或 [params.comments.giscus] 等
+    enabled = false
+
+  [params.colorScheme]
+    toggle = true
+    default = "auto"
+
+# 渲染行为，与 demo 站保持一致
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.extensions]
+      [markup.goldmark.extensions.passthrough]
+        enable = true
+        [markup.goldmark.extensions.passthrough.delimiters]
+          block = [["\\[", "\\]"], ["$$", "$$"]]
+          inline = [["\\(", "\\)"]]
+    [markup.goldmark.renderer]
+      # 允许 markdown 里直接写 HTML
+      unsafe = true
+
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+    ordered = true
+
+  [markup.highlight]
+    noClasses = false
+    codeFences = true
+    guessSyntax = true
+    lineNoStart = 1
+    lineNos = true
+    lineNumbersInTable = true
+    tabWidth = 4
+
+[related]
+  includeNewer = true
+  threshold = 60
+  toLower = false
+  indices = [
+    { name = "tags", weight = 100 },
+    { name = "categories", weight = 200 },
+  ]
+
+# 左侧导航
+[[menus.main]]
+  name = "首页"
+  url = "/"
+  weight = -100
+  [menus.main.params]
+    icon = "home"
+
+[[menus.main]]
+  name = "归档"
+  pageRef = "page/archives"
+  weight = -70
+  [menus.main.params]
+    icon = "archives"
+
+[[menus.main]]
+  name = "搜索"
+  pageRef = "page/search"
+  weight = -60
+  [menus.main.params]
+    icon = "search"
+
+# 侧边栏社交图标
+[[menus.social]]
+  identifier = "github"
+  name = "GitHub"
+  url = "https://github.com/323344hihihi"
+  [menus.social.params]
+  icon = "brand-github"

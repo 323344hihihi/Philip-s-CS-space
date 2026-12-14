@@ -1,11 +1,10 @@
 +++
-title = 'My First Post'
-date = 2026-12-13T15:30:00+08:00
-draft = false  # 确保这里是 false
+title = 'Kali Linux'
+date = 2026-12-14T00:00:00+08:00
+categories = ['OS']
+tags = ['Linux', 'Network Security']
 +++
 
-计算机术语
+I downloaded Kali Linux image from https://www.kali.org/docs/introduction/download-official-kali-linux-images/
 
-RAG 内网穿透 SQL注入
-
-兴趣：网站攻击
+See what's special on it.

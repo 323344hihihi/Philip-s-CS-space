@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+    <channel>
+        <title>Network Security on Philip&#39;s CS space</title>
+        <link>http://localhost:1313/tags/network-security/</link>
+        <description>Recent content in Network Security on Philip&#39;s CS space</description>
+        <generator>Hugo -- gohugo.io</generator>
+        <language>zh-cn</language>
+        <lastBuildDate>Sun, 13 Dec 2026 23:11:30 +0800</lastBuildDate><atom:link href="http://localhost:1313/tags/network-security/index.xml" rel="self" type="application/rss+xml" /><item>
+            <title>Kali Linux</title>
+            <link>http://localhost:1313/p/kali-linux/</link>
+            <pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+            <guid>http://localhost:1313/p/kali-linux/</guid>
+            <description>&lt;p&gt;I downloaded Kali Linux image from &lt;a class=&#34;link&#34; href=&#34;https://www.kali.org/docs/introduction/download-official-kali-linux-images/&#34;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xD;&#xA;    &gt;https://www.kali.org/docs/introduction/download-official-kali-linux-images/&lt;/a&gt;&lt;/p&gt;&#xA;&lt;p&gt;See what&amp;rsquo;s special on it.&lt;/p&gt;&#xA;</description>
+        </item></channel>
+</rss>
